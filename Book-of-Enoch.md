@@ -1,0 +1,1 @@
+[text](https://dn720707.ca.archive.org/0/items/TheCompleteBookOfEnochStandardEnglishVersionJayWinter/The%20Complete%20Book%20of%20Enoch%2C%20Standard%20English%20Version%20-%20Jay%20Winter.pdf)
